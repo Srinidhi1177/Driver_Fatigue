@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Driver Fatigue Monitor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<h1>🚗 Driver Fatigue Monitor</h1>
+
+<div class="main-container">
+
+<div class="video-box">
+<img id="stream" alt="Video stream will appear here">
+<p id="status-chip">IDLE</p>
+</div>
+
+<div class="stats">
+
+<div class="card">
+<h3>EAR</h3>
+<p id="ear">0.000</p>
+<div class="ear-bar-bg">
+<div id="ear-bar"></div>
+</div>
+</div>
+
+<div class="card">
+<h3>Threshold</h3>
+<p id="thr">0.25</p>
+</div>
+
+<div class="card">
+<h3>Counter</h3>
+<p id="cnt">0</p>
+</div>
+
+<div class="card">
+<h3>FPS</h3>
+<p id="fps">0</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="buttons">
+<button id="start">Start</button>
+<button id="stop">Stop</button>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
